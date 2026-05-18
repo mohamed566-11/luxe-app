@@ -1,17 +1,33 @@
-
-# Supabase env
+# Environment files
 .env
 .env.local
-supabase/.env
 
 # VS Code
 .vscode/
 
-# Android local config
-android/local.properties
-
-# Dart tool
+# Flutter / Dart
 .dart_tool/
-
-# Build files
+.packages
+.pub/
 build/
+
+# Android
+android/local.properties
+android/key.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# Generated files
+*.log
+*.tmp
+*.pyc
+.DS_Store
