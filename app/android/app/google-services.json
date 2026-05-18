@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835750851421",
+    "project_id": "luxe-8538f",
+    "storage_bucket": "luxe-8538f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835750851421:android:dd73d958ea71404c65aeb4",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRSFxGosnKraxtIKEvzHHATjZK0PEGAdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

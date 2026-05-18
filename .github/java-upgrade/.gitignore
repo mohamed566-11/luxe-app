@@ -1,0 +1,17 @@
+
+# Supabase env
+.env
+.env.local
+supabase/.env
+
+# VS Code
+.vscode/
+
+# Android local config
+android/local.properties
+
+# Dart tool
+.dart_tool/
+
+# Build files
+build/
